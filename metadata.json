@@ -1,0 +1,7 @@
+{
+  "name": "TubeTune Converter",
+  "description": "A premium YouTube to MP3 and MP4 converter and downloader with AI-enhanced metadata processing and smart search.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
